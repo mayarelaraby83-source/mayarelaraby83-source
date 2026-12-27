@@ -1,35 +1,30 @@
 <picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./dark.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./light.png">
   <source media="(prefers-color-scheme: dark)" srcset="./dark.gif">
-  <source media="(prefers-color-scheme: light)" srcset="./light.gif">
-  <img alt="Animated AI and web development profile for Mayar Elaraby" src="./dark.gif" width="100%">
+  <img width="100%" src="./light.gif" alt="Mayar Elaraby — Computer Science | Machine Learning, Data Analysis and Web Development">
 </picture>
 
-<h1 align="center">Hi, I'm Mayar 👋</h1>
+I'm **Mayar**, a computer science student interested in how algorithms behave in practice. I like making that behavior visible, whether I'm tracing a search through a maze or tracking messages as they move between processes.
 
-<p align="center">
-  Computer Science student exploring Artificial Intelligence, data analysis, and web development.
-</p>
+[Connect on LinkedIn ↗](https://www.linkedin.com/in/mayarelaraby/) &nbsp; · &nbsp; [Browse my repositories ↗](https://github.com/mayarelaraby83-source?tab=repositories)
 
-### 🌱 What I'm learning
-- Artificial Intelligence and Machine Learning
-- Data analysis and problem solving
-- Web development
-- Python and Java
+## Selected projects
 
-### 🧰 Tools & technologies
-<p>
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-  <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
-  <img alt="PyCharm" src="https://img.shields.io/badge/PyCharm-21D789?style=for-the-badge&logo=pycharm&logoColor=black">
-  <img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white">
-  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-  <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black">
-  <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white">
-</p>
+**[UK Road Safety](https://github.com/mayarelaraby83-source/UK-Road-Accidents-KSI-Machine-Learning)** &nbsp; · &nbsp; Machine learning  
+Can we predict whether a crash will cause a serious or fatal injury? This study compares models on UK collision records, using only information available at prediction time.
 
-### 📫 Connect
-<a href="https://www.linkedin.com/in/mayarelaraby/">
-  <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
-</a>
+**[Maze Solver](https://github.com/mayarelaraby83-source/Maze-Solver)** &nbsp; · &nbsp; Python & Pygame  
+Run five search algorithms on the same maze and compare the routes they find, the cells they explore and the time they take.
 
-<p align="center"><sub>Learning by building, one project at a time.</sub></p>
+**[SyncTalk](https://github.com/mayarelaraby83-source/SyncTalk-OS)** &nbsp; · &nbsp; C++ & Qt  
+A desktop chat app with a live monitor that shows how processes exchange messages through shared memory. I worked on the shared buffer and the semaphores that coordinate access to it.
+
+**[AI Job Board](https://github.com/mayarelaraby83-source/ai-job-board)** &nbsp; · &nbsp; Laravel & MySQL  
+Candidates can compare job requirements with their skills, see a match score for each opening and track applications in one place.
+
+## Tools I use
+
+**Data & ML** &nbsp; `Python` `pandas` `scikit-learn` `Jupyter` `Power BI`  
+**Web** &nbsp; `JavaScript` `PHP` `Laravel` `MySQL`  
+**Software development** &nbsp; `C++` `Qt` `Java` `Git`
