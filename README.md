@@ -1,8 +1,7 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./dark.png">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./light.png">
-  <source media="(prefers-color-scheme: dark)" srcset="./dark.gif">
-  <img width="100%" src="./light.gif" alt="Mayar Elaraby — Computer Science | Machine Learning, Data Analysis and Web Development">
+  <source media="(prefers-color-scheme: dark)" srcset="./dark.gif?v=2">
+  <source media="(prefers-color-scheme: light)" srcset="./light.gif?v=2">
+  <img src="./dark.gif?v=2" width="100%" alt="Mayar Elaraby">
 </picture>
 
 I'm **Mayar**, a computer science student interested in how algorithms behave in practice. I like making that behavior visible, whether I'm tracing a search through a maze or tracking messages as they move between processes.
